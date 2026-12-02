@@ -5,6 +5,15 @@ body{
     font-family: "Ubuntu", monospace;
     background-color: #1e1e1e;
 }
+.btn-config {
+  display: inline-block;
+  padding: 10px 24px;
+  border: 2px solid #000000;
+  color: #000000;
+  background-color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
 .outor {
     background-image: url("/kalinin_aa/dvijuha.jpg");
     outline: 5pt solid #0000003f;
