@@ -1,0 +1,18 @@
+{
+  "student": "Калинин Александр",
+  "age": 19,
+  "modules": [
+    "github",
+    "html",
+    "git bash",
+    "git",
+    "ssh",
+    "nginx"
+  ],
+  "deploy": {
+    "group": "И12-25-9А",
+    "path": "i12_25_9b/kalinin_aa",
+    "host": "45.147.178.218"
+  },
+  "generatedAt": "2026-12-02T07:04:54.328Z"
+}
